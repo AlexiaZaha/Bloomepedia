@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers - Bloompedia</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h1>𓍢🌷͙֒ Bloompedia</h1>
+
+        <button id="themeToggle">
+            🌙 Dark Mode
+        </button>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="flowers.html">Flowers</a></li>
+            <li><a href="details.html">Details</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <h2>Search Flowers</h2>
+
+        <input type="text" id="searchInput" placeholder="Search for a flower...">
+
+    </section>
+
+    <!-- Flower Cards -->
+    <section class="featured">
+
+        <div class="flower-container" id="flowerContainer">
+
+            <div class="flower-card" onclick="openFlower('Rose')">
+
+                <img src="images/rose.jpg" alt="Rose">
+
+                <h3>Rose</h3>
+
+                <p>Symbol of love and romance.</p>
+
+            </div>
+
+            <div class="flower-card" onclick="openFlower('Tulip')">
+
+                <img src="images/tulip.jpg" alt="Tulip">
+
+                <h3>Tulip</h3>
+
+                <p>Bright spring flower.</p>
+
+            </div>
+
+            <div class="flower-card" onclick="openFlower('Sunflower')">
+
+                <img src="images/sunflower.jpg" alt="Sunflower">
+
+                <h3>Sunflower</h3>
+
+                <p>Follows sunlight beautifully.</p>
+
+            </div>
+
+            <div class="flower-card" onclick="openFlower('Lily')">
+
+                <img src="images/lily.jpg" alt="Lily">
+
+                <h3>Lily</h3>
+
+                <p>Elegant and fragrant flower.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

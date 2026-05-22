@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Details - Bloompedia</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h1>𓍢🌷͙֒ Bloompedia</h1>
+
+        <button id="themeToggle">
+            🌙 Dark Mode
+        </button>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="flowers.html">Flowers</a></li>
+            <li><a href="details.html">Details</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Details Section -->
+    <section class="details-section">
+        <button class="back-btn" onclick="goBack()">
+            ← Back to Flowers
+        </button>
+
+        <div class="details-card">
+
+            <img id="flowerImage" src="" alt="Flower">
+
+            <div class="details-text">
+
+                <h2 id="flowerName"></h2>
+
+                <p id="flowerDescription"></p>
+
+                <h3>🌞 Sunlight</h3>
+                <p id="flowerSunlight"></p>
+
+                <h3>💧 Watering</h3>
+                <p id="flowerWater"></p>
+
+                <h3>🌿 Uses</h3>
+                <p id="flowerUses"></p>
+
+                 <h3>‼️ Warning 🚩</h3>
+                <p id="flowerWarning"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
