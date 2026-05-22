@@ -232,8 +232,143 @@ const flowers = {
 
         warning:
             "While lilies are beautiful, they can be toxic, especially to pets. Ingesting any part of the plant can cause severe kidney failure in cats, and symptoms in humans may include nausea, vomiting, and abdominal pain. Always handle with care and keep away from pets and children."
-    }
+    },
 
+    Daisy: {
+
+        image: "images/daisy.jpg",
+
+        description:
+            "Daisies are cheerful, perennial flowering plants characterized by their white petals and yellow centers. They belong to the family Asteraceae and are native to Europe and Asia. Daisies are popular in gardens and floral arrangements for their simple beauty and symbolism of innocence and purity.",
+
+        sunlight:
+            "Daisies thrive in full sun, requiring at least 6 hours of direct sunlight daily. They can tolerate some light shade, but too much shade may result in fewer blooms and leggy growth.",
+        
+        water:
+            "Daisies prefer well-drained soil and should be watered regularly to keep the soil consistently moist, especially during dry periods. However, they do not like waterlogged conditions, so good drainage is essential to prevent root rot.",
+
+        uses:
+            "Daisies are primarily used as ornamental plants in gardens and floral arrangements. They are also popular in herbal medicine for their anti-inflammatory and wound-healing properties. Additionally, daisy petals can be used in salads or as a garnish for their mild, slightly bitter flavor.", 
+
+        warning:
+            "Daisies are generally safe, but some people may experience allergic reactions to the pollen. Always handle with care and keep away from pets and children."
+    },
+
+    Orchid: {
+
+        image: "images/orchid.jpg",
+
+        description:
+            "Orchids are a diverse and widespread family of flowering plants known for their intricate and often fragrant blooms. They belong to the family Orchidaceae and are found in almost every habitat, from tropical rainforests to arid deserts. Orchids are prized for their beauty and are popular in horticulture and floral arrangements.",
+        
+        sunlight:
+            "Orchids prefer bright, indirect light. They thrive in locations that receive filtered sunlight or morning sun, but they should be protected from harsh afternoon sun, which can scorch their leaves.",
+
+        water:
+            "Orchids require well-drained soil and should be watered regularly to keep the soil consistently moist, especially during their growing season. However, they do not like waterlogged conditions, so good drainage is essential to prevent root rot.",
+
+        uses:
+            "Orchids are primarily used as ornamental plants in gardens and floral arrangements. They are also popular in traditional medicine for their purported healing properties, and some species are used in the production of vanilla flavoring.",
+        warning:
+            "While orchids are generally safe, some species can cause skin irritation or allergic reactions in sensitive individuals. Always handle with care and keep away from pets and children."
+    },
+
+    Lavender: {
+
+        image: "images/lavender.jpg",
+
+        description:
+            "Lavender is a fragrant, perennial flowering plant belonging to the mint family, Lamiaceae. It is native to the Mediterranean region and is widely cultivated for its aromatic flowers and essential oils. Lavender is known for its calming scent and is often used in aromatherapy, cosmetics, and culinary applications.",
+
+        sunlight:
+            "Lavender thrives in full sun, requiring at least 6 hours of direct sunlight daily. It can tolerate some light shade, but too much shade may result in fewer blooms and leggy growth.", 
+
+        water:
+            "Lavender prefers well-drained soil and should be watered regularly to keep the soil consistently moist, especially during dry periods. However, it does not like waterlogged conditions, so good drainage is essential to prevent root rot.",
+
+        uses: 
+            "Lavender is widely used in aromatherapy for its calming and relaxing properties. It is also used in cosmetics, perfumes, and skincare products for its pleasant scent and potential skin benefits. Additionally, lavender can be used in culinary applications, such as flavoring desserts, teas, and savory dishes.",
+
+        warning:
+            "While lavender is generally safe, some people may experience allergic reactions to the plant or its essential oil. Ingesting large amounts of lavender can also cause nausea and vomiting. Always handle with care and keep away from pets and children."
+    },
+
+    Marigold: {
+
+        image: "images/marigold.jpg",  
+
+        description:
+            "Marigolds are vibrant, annual flowering plants known for their bright orange and yellow blooms. They belong to the genus Tagetes and are native to the Americas. Marigolds are popular in gardens and floral arrangements for their cheerful appearance and symbolism of warmth and creativity.",
+
+        sunlight:
+            "Marigolds thrive in full sun, requiring at least 6 hours of direct sunlight daily. They can tolerate some light shade, but too much shade may result in fewer blooms and leggy growth.",
+
+        water:
+            "Marigolds prefer well-drained soil and should be watered regularly to keep the soil consistently moist, especially during dry periods. However, they do not like waterlogged conditions, so good drainage is essential to prevent root rot.",
+
+        uses:
+            "Marigolds are commonly used in gardens and floral arrangements for their vibrant colors and symbolic meaning. They are also used in traditional medicine for their purported healing properties.",
+        warning:
+            "While marigolds are generally safe, some people may experience allergic reactions to the plant. Always handle with care and keep away from pets and children."
+    },
+    
+    Hydrangea: {
+
+        image: "images/hydrangea.jpg",
+
+        description:
+            "Hydrangeas are large, showy perennial flowering plants known for their distinctive, globe-shaped flower clusters. They belong to the genus Hydrangea and are native to Asia and the Americas. Hydrangeas are popular in gardens and floral arrangements for their beauty and ability to change flower color based on soil pH.",
+
+        sunlight:
+            "Hydrangeas prefer partial shade to full sun, requiring at least 4-6 hours of direct sunlight daily. They can tolerate some light shade, but too much shade may result in fewer blooms and weak growth.",
+
+        water:
+            "Hydrangeas prefer well-drained soil and should be watered regularly to keep the soil consistently moist, especially during dry periods. However, they do not like waterlogged conditions, so good drainage is essential to prevent root rot.",
+
+        uses:
+            "Hydrangeas are commonly used in gardens and floral arrangements for their beauty and distinctive appearance. They are also used in traditional medicine for their purported healing properties.",
+        warning:
+            "While hydrangeas are generally safe, some people may experience allergic reactions to the plant. Always handle with care and keep away from pets and children."
+    },
+
+    Peony: {
+
+        image: "images/peony.jpg",
+
+        description:
+            "Peonies are large, showy perennial flowering plants known for their lush, fragrant blooms. They belong to the genus Paeonia and are native to Asia, Europe, and Western North America. Peonies are popular in gardens and floral arrangements for their beauty and symbolism of romance and prosperity.",
+
+        sunlight:
+            "Peonies thrive in full sun, requiring at least 6 hours of direct sunlight daily. They can tolerate some light shade, but too much shade may result in fewer blooms and leggy growth.",
+
+        water:
+            "Peonies prefer well-drained soil and should be watered regularly to keep the soil consistently moist, especially during dry periods. However, they do not like waterlogged conditions, so good drainage is essential to prevent root rot.",
+
+        uses:
+            "Peonies are commonly used in gardens and floral arrangements for their beauty and symbolism of romance and prosperity.",
+        warning:
+            "While peonies are generally safe, some people may experience allergic reactions to the plant. Always handle with care and keep away from pets and children."
+    },
+
+    Iris: {
+
+        image: "images/iris.jpg",
+
+        description:
+            "Irises are perennial flowering plants known for their striking, colorful blooms and sword-shaped leaves. They belong to the genus Iris and are native to temperate regions of the Northern Hemisphere. Irises are popular in gardens and floral arrangements for their beauty and symbolism of faith, hope, and wisdom.",
+        
+        sunlight:
+            "Irises thrive in full sun, requiring at least 6 hours of direct sunlight daily. They can tolerate some light shade, but too much shade may result in fewer blooms and leggy growth.",
+     
+       water:
+            "Irises prefer well-drained soil and should be watered regularly to keep the soil consistently moist, especially during dry periods. However, they do not like waterlogged conditions, so good drainage is essential to prevent root rot.",
+        
+        uses:
+            "Irises are commonly used in gardens and floral arrangements for their beauty and symbolism of faith, hope, and wisdom.",
+        
+        warning:
+            "While irises are generally safe, some people may experience allergic reactions to the plant. Always handle with care and keep away from pets and children."
+    },
 };
 
 
