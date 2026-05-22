@@ -454,7 +454,6 @@ loadSuggestions();
 
 
 
-
 const themeToggle =
     document.getElementById("themeToggle");
 
@@ -475,7 +474,8 @@ if (themeToggle) {
 
         if (document.body.classList.contains("dark-mode")) {
 
-            themeToggle.textContent = "☀️ Light Mode";
+            themeToggle.innerHTML =
+                  "☀️ Light Mode";
 
             localStorage.setItem(
                 "darkMode",
@@ -484,7 +484,8 @@ if (themeToggle) {
         }
         else {
 
-            themeToggle.textContent = "🌙 Dark Mode";
+            themeToggle.innerHTML =
+                  "🌙 Dark Mode";
 
             localStorage.setItem(
                 "darkMode",

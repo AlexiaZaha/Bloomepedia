@@ -55,3 +55,12 @@
     background-position: center;
 }
 
+
+.dark-mode #themeToggle{
+
+    background: #444;
+
+    color: #ffd166;
+
+    box-shadow: 0 0 15px rgba(255, 209, 102, 0.4);
+}
