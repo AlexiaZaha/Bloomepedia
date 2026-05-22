@@ -28,7 +28,7 @@
         </ul>
     </nav>
 
-    <!-- Search Section -->
+
     <section class="search-section">
 
         <h2>Search Flowers</h2>
@@ -42,7 +42,7 @@
 
         <div class="flower-container" id="flowerContainer">
 
-            <div class="flower-card" onclick="openFlower('Rose')">
+            <div class="flower-card" data-flower="Rose" onclick="openFlower('Rose')">
 
                 <img src="images/rose.jpg" alt="Rose">
 
@@ -52,7 +52,7 @@
 
             </div>
 
-            <div class="flower-card" onclick="openFlower('Tulip')">
+            <div class="flower-card" data-flower="Tulip" onclick="openFlower('Tulip')">
 
                 <img src="images/tulip.jpg" alt="Tulip">
 
@@ -62,7 +62,7 @@
 
             </div>
 
-            <div class="flower-card" onclick="openFlower('Sunflower')">
+            <div class="flower-card" data-flower="Sunflower" onclick="openFlower('Sunflower')">
 
                 <img src="images/sunflower.jpg" alt="Sunflower">
 
@@ -72,16 +72,15 @@
 
             </div>
 
-            <div class="flower-card" onclick="openFlower('Lily')">
+            <div class="flower-card" data-flower="Lily" onclick="openFlower('Lily')">
 
                 <img src="images/lily.jpg" alt="Lily">
 
                 <h3>Lily</h3>
 
-                <p>Elegant and fragrant flower.</p>
+                <p>Elegant and fragrant.</p>
 
             </div>
-
         </div>
 
     </section>

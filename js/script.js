@@ -118,12 +118,39 @@ if (contactForm) {
 }
 
 
-function openFlower(flowerName) {
+function openFlower(flowerName){
 
-    localStorage.setItem("selectedFlower", flowerName);
+    // Save Selected Flower
 
+    localStorage.setItem(
+        "selectedFlower",
+        flowerName
+    );
+
+
+    let flowerClicks =
+        JSON.parse(localStorage.getItem("flowerClicks"))
+        || {};
+
+
+    if(!flowerClicks[flowerName]){
+
+        flowerClicks[flowerName] = 0;
+    }
+
+
+    flowerClicks[flowerName]++;
+
+
+    localStorage.setItem(
+        "flowerClicks",
+        JSON.stringify(flowerClicks)
+    );
+
+  
     window.location.href = "details.html";
 }
+
 
 
 const flowers = {
@@ -335,3 +362,58 @@ if (themeToggle) {
 
 
 }
+
+
+
+// Rearrange Flowers by Popularity
+
+function rearrangeFlowers(){
+
+    const flowerContainer =
+        document.getElementById("flowerContainer");
+
+
+
+    if(!flowerContainer) return;
+
+
+    let cards =
+        Array.from(
+            flowerContainer.querySelectorAll(".flower-card")
+        );
+
+  
+
+    let flowerClicks =
+        JSON.parse(localStorage.getItem("flowerClicks"))
+        || {};
+
+    
+    cards.sort(function(a, b){
+
+        let flowerA =
+            a.dataset.flower;
+
+        let flowerB =
+            b.dataset.flower;
+
+        let clicksA =
+            flowerClicks[flowerA] || 0;
+
+        let clicksB =
+            flowerClicks[flowerB] || 0;
+
+        return clicksB - clicksA;
+    });
+
+
+
+    cards.forEach(function(card){
+
+        flowerContainer.appendChild(card);
+    });
+
+}
+
+
+rearrangeFlowers();
