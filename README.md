@@ -1,2 +1,2 @@
 # Bloomepedia
-A flower website created for PIUG subject and fun
+# A flower website created for PIUG subject and fun
