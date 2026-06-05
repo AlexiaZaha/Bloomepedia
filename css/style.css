@@ -36,7 +36,7 @@ nav{
 }
 
 nav h1{
-    color: white;
+    color: rgb(100, 20, 60);
 }
 
 nav ul{
@@ -79,7 +79,7 @@ nav a:hover{
 }
 
 .hero-text{
-    background-color: rgba(255,255,255,0.8);
+    background-color: rgba(255, 255, 255, 0.8);
 
     padding: 40px;
 
@@ -103,7 +103,7 @@ nav a:hover{
 
     padding: 12px 24px;
 
-    background-color: #f8c8dc;
+    background-color: #e5bacc;
 
     color: white;
 
@@ -145,6 +145,8 @@ nav a:hover{
     background-color: white;
 
     border-radius: 15px;
+
+    position: relative;
 
     overflow: hidden;
 
@@ -323,7 +325,7 @@ form textarea:focus{
 
     border-radius: 10px;
 
-    background-color: #f8c8dc;
+    background-color: #f87eb1;
 
     color: white;
 
@@ -335,7 +337,7 @@ form textarea:focus{
 }
 
 .back-btn:hover{
-    background-color: #f48fb1;
+    background-color: #a73e61;
 }
 
 
